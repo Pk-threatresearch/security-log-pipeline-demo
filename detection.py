@@ -33,7 +33,7 @@ def detect_privilege_escalation(logs):
 
 
 def main():
-    with open("sample_logs.json", "r") as f:
+    with open("log.json", "r") as f:
         logs = json.load(f)
 
     alerts = []
